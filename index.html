@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora de Ahorro 💰</title>
+<meta name="description" content="Descubre cuánto puedes ahorrar cada mes con esta sencilla calculadora.">
+<style>
+body{font-family:sans-serif;text-align:center;background:#fafafa;padding:20px}
+input,button{margin:5px;padding:6px}
+#ad{background:#eee;margin-top:20px;padding:10px;border-radius:6px}
+</style>
+</head>
+<body>
+<h2>💸 Calculadora de Ahorro</h2>
+<p>¿Cuánto puedes ahorrar cada mes?</p>
+<input id="monto" type="number" placeholder="Monto mensual">
+<input id="meses" type="number" placeholder="Meses">
+<button onclick="calc()">Calcular</button>
+<h3 id="res"></h3>
+<div id="ad">[Aquí irá tu código de anuncio de AdSense]</div>
+<script>
+function calc(){
+ let m=+monto.value, n=+meses.value;
+ if(!m||!n) return;
+ res.textContent=`En ${n} meses tendrás $${(m*n).toFixed(2)}`;
+}
+</script>
+</body>
+</html>
